@@ -1,18 +1,18 @@
 {
  "files": {
   "lenses.db": {
-   "sha256": "935c85ffe597b779d9888c14ef6a8532e32a011201f2abc1a82a96667962d853",
-   "size": 3989504
+   "sha256": "a65bd0f68be76faab8050ceccd549cb9bd46dfce244cf9ac55996f6e00611a28",
+   "size": 3993600
   },
   "lensfun-xml.tar.xz": {
-   "sha256": "464e4dae3eefc3938f7d7c883159c845b1d48db06e2fe23563aa6243d91894c7",
-   "size": 401596
+   "sha256": "d6018be18e87a7236a8f6b448d2fcf4d2716cdf3055ce371a789f72f37c824b6",
+   "size": 401972
   }
  },
  "schema_version": 4,
  "source": {
-  "sha256": "72e7de2e287e29903cf21b4136423b8902ea7a47f45f631bed0e0f8b8989e62f",
+  "sha256": "b0a4d8185c0774756d837bc4a93720d6433504a6767dcc0a64593dada924b7cb",
   "url": "https://lensfun.github.io/db/version_1.tar.bz2"
  },
- "updated": "2026-12-04T03:57:44Z"
+ "updated": "2026-12-07T12:46:39Z"
 }
